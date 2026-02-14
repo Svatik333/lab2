@@ -51,4 +51,4 @@ export default tseslint.config({
     ...reactDom.configs.recommended.rules,
   },
 })
-```LAB2
+```LAB2.2

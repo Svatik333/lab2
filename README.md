@@ -51,4 +51,4 @@ export default tseslint.config({
     ...reactDom.configs.recommended.rules,
   },
 })
-```LAB2.2
+```"Виконання лабораторної роботи №3 студентів групи ПП-42"
